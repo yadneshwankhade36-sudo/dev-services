@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Websites Fixed Fast — Landing Pages, Bug Fixes & Bots</title>
+<meta name="description" content="Freelance web developer: responsive landing pages in 48 hours, HTML/CSS/JS bug fixes, and Telegram bots / automation scripts.">
+<style>
+  :root{
+    --bg:#0b0f14; --card:#121822; --line:#1f2a37;
+    --text:#e6edf3; --muted:#93a4b8; --accent:#4ade80; --accent2:#38bdf8;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{font-weight:700;letter-spacing:.2px}
+  .brand span{color:var(--accent)}
+  .nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:18px}
+  .nav a:hover{color:var(--text)}
+  .hero{padding:80px 0 56px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:auto -20% 10% -20%;height:280px;
+    background:radial-gradient(60% 100% at 50% 0,rgba(74,222,128,.14),transparent 70%);
+    pointer-events:none}
+  .kicker{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);border:1px solid rgba(74,222,128,.35);border-radius:999px;
+    padding:5px 12px;margin-bottom:18px}
+  h1{font-size:clamp(32px,5.5vw,54px);line-height:1.08;margin:0 0 18px;letter-spacing:-.02em}
+  h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:18px;color:var(--muted);max-width:640px;margin:0 0 28px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:600;
+    text-decoration:none;border:1px solid var(--line)}
+  .btn.primary{background:var(--accent);color:#06210f;border-color:transparent}
+  .btn.ghost{color:var(--text)}
+  .btn:hover{transform:translateY(-1px)}
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-size:26px;margin:0 0 8px;letter-spacing:-.01em}
+  .sub{color:var(--muted);margin:0 0 28px}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card h3{margin:0 0 6px;font-size:18px}
+  .card p{color:var(--muted);margin:0 0 14px;font-size:15px}
+  .price{font-weight:700;font-size:15px;color:var(--accent)}
+  ul.clean{list-style:none;padding:0;margin:0}
+  ul.clean li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+  ul.clean li:last-child{border:0}
+  ul.clean li b{color:var(--text);font-weight:600}
+  ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px}
+  ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);
+    border-radius:12px;padding:16px 18px 16px 58px;position:relative;color:var(--muted)}
+  ol.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:28px;height:28px;
+    border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px;
+    color:#06210f;background:var(--accent)}
+  ol.steps li b{color:var(--text)}
+  .two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  footer{padding:36px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  .note{font-size:13px;color:var(--muted);background:#0f2027;border:1px solid var(--line);
+    border-radius:10px;padding:12px 14px}
+  @media(max-width:600px){.nav a{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">dev<span>.</span>studio</div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero wrap">
+  <span class="kicker">Available for new projects</span>
+  <h1>Websites fixed fast.<br>Landing pages in <em>48 hours</em>.</h1>
+  <p class="lead">I build responsive pages, fix broken HTML/CSS/JavaScript, and automate repetitive work with small bots and scripts. Clear scope, fixed price, delivered on time.</p>
+  <div class="cta">
+    <a class="btn primary" href="#contact">Start a project</a>
+    <a class="btn ghost" href="#services">See pricing</a>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Services</h2>
+    <p class="sub">Fixed-scope packages. No hourly surprises.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Bug fixing</h3>
+        <p>Broken layout, mobile issues, JS errors, forms that don't submit. Send the repo or the page.</p>
+        <div class="price">from ₹1,200 · 24h</div>
+      </div>
+      <div class="card">
+        <h3>Landing page</h3>
+        <p>One responsive page from your text/design: hero, sections, contact form, fast and mobile-first.</p>
+        <div class="price">from ₹3,500 · 48h</div>
+      </div>
+      <div class="card">
+        <h3>Bots &amp; automation</h3>
+        <p>Telegram bot, price checker, report generator, sheet automation — small tools that save hours.</p>
+        <div class="price">from ₹2,500 · 3–5 days</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="sub">Simple, written scope before any payment leaves escrow.</p>
+    <ol class="steps">
+      <li><b>Describe the task.</b> Send the page, repo, or bot idea. I reply with scope, price and delivery date.</li>
+      <li><b>Approve the scope.</b> Fixed price agreed in chat. Milestone on the platform.</li>
+      <li><b>Delivery &amp; one free revision.</b> You test it; I fix anything that doesn't match the agreed scope.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What you can expect</h2>
+    <div class="two">
+      <ul class="clean">
+        <li><b>Clean, hand-written code</b> — no bloated page builders</li>
+        <li><b>Mobile-first</b> — tested at 360px, 768px and desktop</li>
+        <li><b>Fast pages</b> — no heavy frameworks unless you need them</li>
+      </ul>
+      <ul class="clean">
+        <li><b>Source files included</b> — you own the code</li>
+        <li><b>One revision</b> included in every package</li>
+        <li><b>Reply within a few hours</b> on working days</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>FAQ</h2>
+    <div class="two">
+      <div class="card">
+        <h3>Do you work with existing sites?</h3>
+        <p>Yes — most orders are fixes or single sections added to a site that already exists.</p>
+      </div>
+      <div class="card">
+        <h3>What do you need from me?</h3>
+        <p>Text, logo, colors (optional) and access to the page or repo. If you have none, I use a clean default style.</p>
+      </div>
+      <div class="card">
+        <h3>Do you do deadlines?</h3>
+        <p>Yes. Delivery date is agreed before the order starts. Rush delivery is available for a small add-on.</p>
+      </div>
+      <div class="card">
+        <h3>Payments</h3>
+        <p>Through the platform's escrow (Fiverr/Upwork) so both sides are protected. No off-platform payments.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Start a project</h2>
+    <p class="sub">Tell me what's broken or what you need built.</p>
+    <div class="card">
+      <p style="margin-bottom:6px"><b>GitHub:</b> <a href="https://github.com/yadneshwankhade36-sudo">yadneshwankhade36-sudo</a></p>
+      <p style="margin:0"><b>Fiverr / Upwork:</b> message me on the platform — hired per project.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>dev.studio — web development &amp; small automation.</div>
+    <div style="margin-top:6px">Built to be fast, readable and easy to maintain.</div>
+  </div>
+</footer>
+</body>
+</html>
